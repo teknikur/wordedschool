@@ -1,0 +1,2 @@
+# wordedschool
+If you want to coin a new word—whether you're a linguistics nerd like me or an author looking for fresh words for your book—this site is for you.  The goal is to use real linguistic and grammatical rules to generate "new" words. Here's the plan: imagine you want a word for someone who loves apples. You pick a root word from a list on the site, adjust your settings to match the meaning you're looking for, and get Milophile (milo = apple in Greek, -phile = lover of).
