@@ -1,0 +1,20 @@
+# Large raw dictionary dumps (Kaikki / Wiktionary)
+*.jsonl
+*.jsonl.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Web build (if you add a bundler later)
+node_modules/
+dist/
+.env
+
+# OS & Editor files
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

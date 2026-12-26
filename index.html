@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worded</title>
+</head>
+<body>
+    <main>
+        <h1>Worded</h1>
+        <form id="controls">
+            <div>
+                <label for="origin-select">Origin</label>
+                    <select name="origin" id="origin">
+                        <option value="Any">Any</option>
+                        <option value="Old English">Old English</option>
+                        <option value="Latin">Latin</option>
+                        <option value="Greek">Greek</option>
+                    </select>
+            </div>
+            <div>
+                <label for="root-select">Root</label>
+                <select name="root-select" name="rootId" disabled>
+                    <option value="">Any root (random)</option>
+                </select>
+            </div>
+            <div>
+                <label for="prefix-select">Prefix</label>
+                <select name="prefix-select" name="usePrefix">
+                    <option value="auto">Auto</option>
+                    <option value="true">Always</option>
+                    <option value="false">Never</option>
+                </select>
+            </div>
+            <button id="generate-btn" type="submit" disabled>Generate</button>
+        </form>
+        <section id="result" aria-live="polite">
+            <p id="status">Loading morpheme data...</p>
+            <h2 id="word-output" hidden></h2>
+            <p id="meta-output" hidden></p>
+            <p id="parts-output" hidden></p>
+        </section>
+    </main>
+    <script type="module" src="./src/app.js"></script>
+</body>
+</html>
